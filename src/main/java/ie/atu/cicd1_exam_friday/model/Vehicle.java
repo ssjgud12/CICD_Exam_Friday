@@ -1,8 +1,7 @@
-package ie.atu.cicd1_exam_friday;
+package ie.atu.cicd1_exam_friday.model;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
 import lombok.Builder;

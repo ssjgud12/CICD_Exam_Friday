@@ -1,8 +1,9 @@
-package ie.atu.cicd1_exam_friday;
+package ie.atu.cicd1_exam_friday.Service;
+
+import ie.atu.cicd1_exam_friday.model.Vehicle;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Optional;
 
 public class VehicleService
 {
